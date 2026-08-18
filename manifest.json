@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "deepseek.peak",
+  "name": "DeepSeek Peak",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Peak-hour DeepSeek API pricing in the Omarchy bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "DeepSeek Peak",
+    "description": "A bar widget that shows the current DeepSeek API pricing tier (peak or off-peak), the countdown to the next change, the per-model rate matrix, and a 24-hour timeline of peak windows.",
+    "category": "Utilities",
+    "defaultSection": "right",
+    "allowMultiple": false
+  },
+  "author": "tolaseadegbite"
+}
