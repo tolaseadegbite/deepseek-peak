@@ -5,6 +5,10 @@ A bar widget for [Omarchy](https://omarchy.org) that shows the current
 peak or off-peak — with a live countdown to the next change, the per-model rate
 matrix, and a 24-hour timeline of the peak windows.
 
+## Preview
+
+![DeepSeek Peak widget](preview.png)
+
 ## Features
 
 - **Badge** — a dot + `DS PEAK` label. The dot pulses while peak pricing is active.
